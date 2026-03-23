@@ -20,8 +20,7 @@ python3 makeJop.py
 
 
 ![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
+* The photon energy distribution.
 
-![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
-
-![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
-
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_Z_t_photon_E_Theta_Z.png)
+* The photon flux as a function of Z position indicates that photons with energies below 10 MeV exhibit a peak around 2 cm.
