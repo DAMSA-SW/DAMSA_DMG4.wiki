@@ -1,4 +1,4 @@
-# The Tungsten target Geant4 simulation with a 8 GeV electron beam
+# The tungsten target Geant4 simulation with a 8 GeV electron beam
 
 Run Geant4 
 ```
