@@ -12,3 +12,16 @@ python3 makeJop.py
 ```
 ## Photon distribution
 ![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_2D_E_Theta_t_photon_E_Theta_Z.png)
+* The photon flux as a function of energy and angle is shown. Photons with energies above 1 GeV exhibit a peak around 0.001 rad.
+
+
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_2D_E_Z_t_photon_E_Theta_Z.png)
+* The photon flux as a function of energy and Z position is presented. Photons with energies above 1 GeV are highly localized within 2 mm.
+
+
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
+
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
+
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_1D_E_t_photon_E_Theta_Z.png)
+
