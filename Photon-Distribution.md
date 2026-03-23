@@ -1,1 +1,0 @@
-The photon energy-angle distribution 
