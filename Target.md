@@ -11,4 +11,4 @@ make
 python3 makeJop.py
 ```
 ## Photon distribution
-[Download photon distribution](https://github.com/DAMSA-SW/DAMSA_DMG4/raw/target_photon/output/eBeam_t_photon_E_Theta_Z.pdf)
+![](https://github.com/DAMSA-SW/DAMSA_DMG4/blob/target_photon/output/eBeam_2D_E_Theta_t_photon_E_Theta_Z.png)
